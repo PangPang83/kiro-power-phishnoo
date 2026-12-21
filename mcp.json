@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "phishnoo-sandbox": {
+      "type": "http",
+      "url": "https://api.phishnoo.nl/mcp/chatgpt"
+    }
+  }
+}

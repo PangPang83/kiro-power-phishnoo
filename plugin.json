@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "phishnoo-sandbox",
+  "version": "1.0.0",
+  "description": "Connect Kiro to the keyless Phishnoo Security Awareness Sandbox MCP server for synthetic Human Firewall Score, Deep Reporting campaigns, and team training progress.",
+  "author": {
+    "name": "Eva",
+    "email": "eva@phishnoo.com",
+    "url": "https://phishnoo.com/"
+  },
+  "homepage": "https://api.phishnoo.nl/docs/kiro/",
+  "license": "MIT",
+  "keywords": [
+    "phishnoo",
+    "security-awareness",
+    "phishing-simulation",
+    "human-firewall-score",
+    "deep-reporting",
+    "mcp",
+    "cybersecurity"
+  ]
+}
